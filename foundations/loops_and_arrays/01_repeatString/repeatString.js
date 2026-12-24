@@ -1,5 +1,10 @@
-const repeatString = function() {
-
+const repeatString = function(Word,times) {
+    if(times<0)return "ERROR";
+    let string="";
+    for(let i=0;i<times;i++){
+        string+=Word;
+    }
+    return string;
 };
 
 // Do not edit below this line
